@@ -265,7 +265,7 @@ def remov_gen():
 
     return Response("Genero não encontrado.", 404)
 
-app.run()
+app.run(host="0.0.0", port=5000)
 
 
 # Json para adm:
